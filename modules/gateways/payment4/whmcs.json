@@ -1,0 +1,25 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-gateways",
+    "name": "payment4",
+    "license": "proprietary",
+    "category": "payments",
+    "description": {
+        "name": "Payment4",
+        "tagline": "Accepting Crypto Payments."
+    },
+   "logo": {
+        "filename": "logo.png"
+    },
+    "support": {
+        "homepage": "https:\/\/payment4.com\/", 
+        "docs_url": "https:\/\/payment4.com\/document\/",
+        "support_url": "https:\/\/payment4.com\/contact-us\/"
+    },
+    "authors": [
+    {
+      "name": "Payment4",
+      "homepage": "https:\/\/payment4.com\/"
+    }
+  ]
+}
